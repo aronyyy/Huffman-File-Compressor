@@ -7,7 +7,7 @@ A lossless file compression and decompression system implemented in C++ using Hu
 - Lossless compression/decompression
 - Bitwise file operations
 - Frequency table serialization
-- Supports complete ASCII datasets
+- Supports complete ASCII dataset
 
 ## Usage
 
